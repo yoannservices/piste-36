@@ -1,4 +1,4 @@
-# Piste 36
+# Avion de chasse – Piste 36
 
 *Ancien nom : Sky Pilot (Horizon).*
 
@@ -40,7 +40,7 @@ Aucune installation : ouvrez `index.html` dans un navigateur, ou servez le dossi
 npx --yes http-server . -p 5180 -c-1 -o
 ```
 
-puis http://localhost:5180/loisirs/piste-36/
+puis http://localhost:5180/loisirs/avion-chasse-piste-36/
 
 ## Structure
 
@@ -69,3 +69,7 @@ Résumé de ce que fait le code, tenu à jour à chaque modification : le lire s
 ## Crédits des modèles 3D
 
 Véhicules réels sous licence CC-BY (Sketchfab) : auteurs et licences dans `assets/models/CREDITS.md`.
+
+
+## Interface (2026-12-11)
+Thème sombre et calme (bloc daté à la fin de `style.css`).
